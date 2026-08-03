@@ -40,7 +40,7 @@ I develop robust web services, REST/gRPC APIs, and microservice architectures. I
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Gleb4ik2001&theme=tokyonight" alt="GitHub Streak" />
+  <img src="https://ghchart.rshah.org/40c463/Gleb4ik2001" alt="График коммитов Gleb4ik2001" />
 </p>
 
 ---

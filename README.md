@@ -35,12 +35,15 @@ I develop robust web services, REST/gRPC APIs, and microservice architectures. I
 ### Statistics on GitHub
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Gleb4ik2001&show_icons=true&theme=tokyonight&count_private=true" alt="GitHub Stats" height="170" />
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Gleb4ik2001&layout=compact&theme=tokyonight" alt="Top Languages" height="170" />
+  <img src="https://vercel.app" height="150" alt="GitHub Stats" />
+  <img src="https://vercel.app" height="150" alt="Top Languages" />
+</p>
+<p align="center">
+  <img src="https://vercel.app" height="150" alt="Productive Time" />
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/40c463/Gleb4ik2001" alt="График коммитов Gleb4ik2001" />
+  <img src="https://rshah.org" alt="График коммитов Gleb4ik2001" />
 </p>
 
 ---

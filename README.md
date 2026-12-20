@@ -1,4 +1,4 @@
-# 👋 HI! I'm Gleb | Backend Developer/ Security Engineer
+# 👋 HI! I'm Gleb | Backend Developer/Security Engineer
 
 I develop robust web services, REST/gRPC APIs, and microservice architectures. I am passionate about cybersecurity, the integration of AI/RAG solutions, and CI/CD process automation.
 

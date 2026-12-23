@@ -1,4 +1,4 @@
-# 👋 HI! I'm Gleb | Backend Developer/Security Engineer
+# Hi! I'm Gleb | Backend Developer / Security Engineer
 
 I develop robust web services, REST/gRPC APIs, and microservice architectures. I am passionate about cybersecurity, the integration of AI/RAG solutions, and CI/CD process automation.
 
@@ -23,7 +23,7 @@ I develop robust web services, REST/gRPC APIs, and microservice architectures. I
 
 ---
 
-### What I do?
+### What I do
 
 - I develop scalable backend services using **Django** and **FastAPI**.
 - I containerize applications using **Docker** and set up deployment pipelines.
@@ -35,21 +35,23 @@ I develop robust web services, REST/gRPC APIs, and microservice architectures. I
 ### Statistics on GitHub
 
 <p align="center">
-  <img src="https://vercel.app" height="150" alt="GitHub Stats" />
-  <img src="https://vercel.app" height="150" alt="Top Languages" />
-</p>
-<p align="center">
-  <img src="https://vercel.app" height="150" alt="Productive Time" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Gleb4ik2001&show_icons=true&theme=tokyonight&hide_border=true" height="165" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Gleb4ik2001&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://rshah.org" alt="График коммитов Gleb4ik2001" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Gleb4ik2001&theme=tokyonight&utcOffset=3" height="165" alt="Productive Time" />
+  <img src="https://streak-stats.demolab.com?user=Gleb4ik2001&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://ghchart.rshah.org/409ba5/Gleb4ik2001" alt="Gleb4ik2001 contribution chart" />
 </p>
 
 ---
 
-### Contacts
+### 📫 Contacts
 
 - **Telegram:** [@daybreak09](https://t.me/daybreak09)
-- **LinkedIn:** [linkedin.com/in/gleb-kalashnikov/](https://www.linkedin.com/in/gleb-kalashnikov/)
-- **Email:** g.kalashnikovvv@gmail.com
+- **LinkedIn:** [linkedin.com/in/gleb-kalashnikov](https://www.linkedin.com/in/gleb-kalashnikov/)
+- **Email:** [g.kalashnikovvv@gmail.com](mailto:g.kalashnikovvv@gmail.com)

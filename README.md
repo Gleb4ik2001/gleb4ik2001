@@ -50,7 +50,7 @@ I develop robust web services, REST/gRPC APIs, and microservice architectures. I
 
 ---
 
-### 📫 Contacts
+### Contacts
 
 - **Telegram:** [@daybreak09](https://t.me/daybreak09)
 - **LinkedIn:** [linkedin.com/in/gleb-kalashnikov](https://www.linkedin.com/in/gleb-kalashnikov/)
